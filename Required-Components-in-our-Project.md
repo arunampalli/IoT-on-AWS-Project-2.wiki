@@ -18,6 +18,7 @@ thinks about unimportant outside equipment, including the front-end module, is p
 include inconsequential PCB area. The ESP8266 supports APSD for VoIP applications and
 Bluetooth coexistence interfaces, it contains a self-adjusted RF empowering it to work under
 each and every working condition, what's more, requires no outside RF parts.
+
 ![ESP8266_Wi-Fi Module](https://user-images.githubusercontent.com/38745074/112115294-4251f000-8b76-11eb-9464-bf4df2133309.jpg)
 
 3. MOSFET:
@@ -44,5 +45,6 @@ Closed" switch.
  Improvement Type – the transistor requires a Gate-Source voltage, (VGS ) to switch
 the gadget "ON". The improvement mode MOSFET is equal to a "Regularly Open"
 switch.
+
 ![MOSFET](https://user-images.githubusercontent.com/38745074/112115697-b68c9380-8b76-11eb-9e58-c8cb5dc3e407.jpg)
 
