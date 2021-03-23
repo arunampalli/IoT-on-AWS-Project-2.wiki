@@ -1,6 +1,7 @@
 _**What is IoT?**_
 
 As this project is an implementation of IoT Technology, let's know what exactly the term "IoT" means. The "IoT" stands for "Internet of Things" and it is the network of physical devices which incorporates home appliances embedded with electronics,actuators and sensors for the purpose of connecting and exchanging data with other devices and systems over the internet. These devices range from ordinary household objects to sophisticated industrial tools. Connecting everyday things embedded with electronics, software, and sensors to internet enabling to collect and exchange data without human interaction is called as the Internet of Things (IoT). Realtime examples of IoT are Smarthome security systems, wearable health monitors, wireless tracking, biometric cyber security scanning and many more.
+![what-is-an-internet-of-things](https://user-images.githubusercontent.com/38745074/112113810-8c39d680-8b74-11eb-9314-f5ea28b48de1.png)
 
 _**Why Is Internet of Things (IoT) so important?**_
 
@@ -11,6 +12,7 @@ By means of low-cost computing, the cloud, big data, analytics, and mobile techn
 
 IoT devices are pieces of hardware, such as sensors, actuators, gadgets, appliances, or machines, that are programmed for certain applications and can transmit data over the internet or other networks. They can be embedded into other mobile devices, industrial equipment, environmental sensors, medical devices, and more.
 Increasingly, IoT devices are using AI and machine learning to bring intelligence and autonomy to systems and processes, such as autonomous driving, industrial smart manufacturing, medical equipment, and home automation. Many of these devices are small, power- and cost-constrained microcontroller-based systems. Network bandwidth and consumer expectations around data privacy and user experience continue to demand more on-device processing, where data is processed on the IoT endpoint, rather than using cloud-based approaches.
+![iot-embedded-devices](https://user-images.githubusercontent.com/38745074/112113808-8ba14000-8b74-11eb-9388-07cdfd76149e.png)
 
 1.2 _**Communication Protocols used in IoT devices:**_
 Whenever we talk about the internet of things, a huge number of devices connected over the internet come to mind. And to let them function well, the communication network between the devices is crucial. This is where protocol makes an entry in the IoT world. IoT communication protocols are modes of communication that ensure optimum security to the data being exchanged between IoT connected devices.
