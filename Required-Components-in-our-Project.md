@@ -62,3 +62,14 @@ establishments, cameras and different sorts of innovations. They are valuable as
 low vitality utilization and low warmth age.
 
 ![ir_led](https://user-images.githubusercontent.com/38745074/112116389-78dc3a80-8b77-11eb-9ac7-47821aff2eda.jpg)
+
+5. DHT Sensor:
+
+The DHT11 is an essential, ultra minimal effort advanced temperature and stickiness sensor. It
+utilizes a capacitive dampness sensor and a thermistor to gauge the encompassing air, and
+releases an advanced flag on the information stick (no simple information pins required). Its
+genuinely easy to utilize, yet requires cautious planning to get information. The main genuine
+17 drawback of this sensor is you can just get new information from it once at regular intervals, so
+when utilizing our library, sensor readings can be as long as 2 seconds old.
+
+![dht](https://user-images.githubusercontent.com/38745074/112116743-d40e2d00-8b77-11eb-88c1-bf1d0e0dc38b.jpg)
