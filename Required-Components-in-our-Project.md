@@ -48,3 +48,17 @@ switch.
 
 ![MOSFET](https://user-images.githubusercontent.com/38745074/112115697-b68c9380-8b76-11eb-9e58-c8cb5dc3e407.jpg)
 
+4. _**Infrared LED Bulb:**_
+An IR LED (infrared light emitting diode) is a solid state lighting (SSL) device that emits light
+in the infrared range of the electromagnetic radiatiating spectrum. IR LEDs take into account
+shoddy, proficient creation of infrared light, which is electromagnetic radiation in the 700 nm to
+1mm territory. IR LEDs are helpful in various kinds of gadgets, including numerous sorts of
+remote controls for TVs and different hardware. Utilized with infrared cameras, IR LEDs can
+act like a spot light while staying imperceptible to the stripped eye. Not at all like LEDs that
+venture portions of the noticeable light range, IRLEDs are not used to give lighting. They are, rather, most regularly utilized in different flag exchange frameworks, for example, in
+remote controls for TVs, night-vision cameras and different gadgets. An IRLED light emissions
+information signs to control the gadget. IRLEDs are additionally utilized in security
+establishments, cameras and different sorts of innovations. They are valuable as a result of their
+low vitality utilization and low warmth age.
+
+![ir_led](https://user-images.githubusercontent.com/38745074/112116389-78dc3a80-8b77-11eb-9ac7-47821aff2eda.jpg)
