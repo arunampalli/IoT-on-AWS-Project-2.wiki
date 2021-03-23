@@ -21,7 +21,7 @@ each and every working condition, what's more, requires no outside RF parts.
 
 ![ESP8266_Wi-Fi Module](https://user-images.githubusercontent.com/38745074/112115294-4251f000-8b76-11eb-9464-bf4df2133309.jpg)
 
-3. MOSFET:
+3. _**MOSFET:**_
 
 The most common type of insulated gate FET which is used in many different types of electronic
 circuits is called the Metal Oxide Semiconductor Field Effect Transistor or MOSFET for short.
