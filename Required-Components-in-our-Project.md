@@ -49,6 +49,7 @@ switch.
 ![MOSFET](https://user-images.githubusercontent.com/38745074/112115697-b68c9380-8b76-11eb-9e58-c8cb5dc3e407.jpg)
 
 4. _**Infrared LED Bulb:**_
+
 An IR LED (infrared light emitting diode) is a solid state lighting (SSL) device that emits light
 in the infrared range of the electromagnetic radiatiating spectrum. IR LEDs take into account
 shoddy, proficient creation of infrared light, which is electromagnetic radiation in the 700 nm to
@@ -63,7 +64,7 @@ low vitality utilization and low warmth age.
 
 ![ir_led](https://user-images.githubusercontent.com/38745074/112116389-78dc3a80-8b77-11eb-9ac7-47821aff2eda.jpg)
 
-5. DHT Sensor:
+5. _**DHT Sensor:**_
 
 The DHT11 is an essential, ultra minimal effort advanced temperature and stickiness sensor. It
 utilizes a capacitive dampness sensor and a thermistor to gauge the encompassing air, and
