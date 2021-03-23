@@ -78,3 +78,10 @@ genuinely easy to utilize, yet requires cautious planning to get information. Th
 when utilizing our library, sensor readings can be as long as 2 seconds old.
 
 ![dht](https://user-images.githubusercontent.com/38745074/112116743-d40e2d00-8b77-11eb-88c1-bf1d0e0dc38b.jpg)
+
+6. _**Arduino IDE:**_
+
+The Arduino Software (IDE) allows you to write programs and upload them to your board. In the Arduino Software page you will find two options:
+If you have a reliable Internet connection, you should use the online IDE (Arduino Web Editor). It will allow you to save your sketches in the cloud, having them available from any device and backed up. You will always have the most up-to-date version of the IDE without the need to install updates or community generated libraries.If you would rather work offline, you should use the latest version of the desktop IDE.
+
+![IDE](https://user-images.githubusercontent.com/38745074/112118077-403d6080-8b79-11eb-9c93-36d72b87f804.png)
