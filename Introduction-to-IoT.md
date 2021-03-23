@@ -1,4 +1,4 @@
-_**What is IoT? **_
+_**What is IoT?**_
 
 As this project is an implementation of IoT Technology, let's know what exactly the term "IoT" means. The "IoT" stands for "Internet of Things" and it is the network of physical devices which incorporates home appliances embedded with electronics,actuators and sensors for the purpose of connecting and exchanging data with other devices and systems over the internet. These devices range from ordinary household objects to sophisticated industrial tools. Connecting everyday things embedded with electronics, software, and sensors to internet enabling to collect and exchange data without human interaction is called as the Internet of Things (IoT). Realtime examples of IoT are Smarthome security systems, wearable health monitors, wireless tracking, biometric cyber security scanning and many more.
 
