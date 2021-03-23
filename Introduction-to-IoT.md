@@ -38,3 +38,5 @@ Processing IoT Data - The massive amount of data that IoT sensors and devices ge
 · Store or create a backup of the newly transformed format.
 · Filter any repetitive, outdated, or unwanted data to help improve accuracy.
 · Integrate additional structured (or unstructured) data from other sources to help enrich your current data set.
+
+![iot-decision-framework](https://user-images.githubusercontent.com/38745074/112117317-7af2c900-8b78-11eb-95e1-616c8a76b172.png)
