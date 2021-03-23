@@ -1,6 +1,6 @@
 As you have seen https://github.com/arunampalli/IoT-on-AWS---Project-2/wiki/Introduction-to-IoT, now let us know what components we have used in our project. 
 
-1. _**Arduino board: **_
+1.  _**Arduino board:**_
 
 2. _**ESP8266 Wi-Fi Module:**_
 
