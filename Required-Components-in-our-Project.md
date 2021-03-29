@@ -25,50 +25,7 @@ each and every working condition, what's more, requires no outside RF parts.
 
 ![ESP8266_Wi-Fi Module](https://user-images.githubusercontent.com/38745074/112115294-4251f000-8b76-11eb-9464-bf4df2133309.jpg)
 
-3. _**MOSFET:**_
-
-The most common type of insulated gate FET which is used in many different types of electronic
-circuits is called the Metal Oxide Semiconductor Field Effect Transistor or MOSFET for short.
-The IGFET or MOSFET is a voltage controlled field effect transistor that differs from a JFET15 in that it has a “Metal Oxide” Gate electrode which is electrically insulated from the main
-semiconductor n-channel or p-channel by a very thin layer of insulating material usually silicon
-dioxide, commonly known as glass.
-This ultrathin insulated metal gate electrode can be thought of as one plate of a capacitor. The
-isolation of the controlling Gate makes the input resistance of the MOSFET extremely high way
-up in the Mega-ohms (MΩ) region thereby making it almost infinite. s the Gate terminal is
-electrically disengaged from the fundamental flow conveying channel between the channel and
-source, "NO flow streams into the door" and simply like the JFET, the MOSFET likewise acts
-like a voltage controlled resistor where the flow moving through the principle channel between
-the Drain and Source is corresponding to the information voltage. Additionally like the JFET,
-the MOSFETs high information obstruction can without much of a stretch collect a lot of static
-charge bringing about the MOSFET winding up effectively harmed except if deliberately took
-care of or secured. Like the past JFET instructional exercise, MOSFETs are three terminal contraptions with a Gate,Drain and Source and both P-channel (PMOS) and N-channel (NMOS) MOSFETs are available.
-The primary distinction this time is that MOSFETs are accessible in two essential structures:
- Consumption Type – the transistor requires the Gate-Source voltage, (VGS ) to
-switch the gadget "OFF". The consumption mode MOSFET is equal to a "Regularly
-Closed" switch.
- Improvement Type – the transistor requires a Gate-Source voltage, (VGS ) to switch
-the gadget "ON". The improvement mode MOSFET is equal to a "Regularly Open"
-switch.
-
-![MOSFET](https://user-images.githubusercontent.com/38745074/112115697-b68c9380-8b76-11eb-9e58-c8cb5dc3e407.jpg)
-
-4. _**Infrared LED Bulb:**_
-
-An IR LED (infrared light emitting diode) is a solid state lighting (SSL) device that emits light
-in the infrared range of the electromagnetic radiatiating spectrum. IR LEDs take into account
-shoddy, proficient creation of infrared light, which is electromagnetic radiation in the 700 nm to
-1mm territory. IR LEDs are helpful in various kinds of gadgets, including numerous sorts of
-remote controls for TVs and different hardware. Utilized with infrared cameras, IR LEDs can
-act like a spot light while staying imperceptible to the stripped eye. Not at all like LEDs that
-venture portions of the noticeable light range, IRLEDs are not used to give lighting. They are, rather, most regularly utilized in different flag exchange frameworks, for example, in
-remote controls for TVs, night-vision cameras and different gadgets. An IRLED light emissions
-information signs to control the gadget. IRLEDs are additionally utilized in security
-establishments, cameras and different sorts of innovations. They are valuable as a result of their
-low vitality utilization and low warmth age.
-
-![ir_led](https://user-images.githubusercontent.com/38745074/112116389-78dc3a80-8b77-11eb-9ac7-47821aff2eda.jpg)
-
-5. _**DHT Sensor:**_
+3. _**DHT Sensor:**_
 
 The DHT11 is an essential, ultra minimal effort advanced temperature and stickiness sensor. It
 utilizes a capacitive dampness sensor and a thermistor to gauge the encompassing air, and
@@ -79,9 +36,14 @@ when utilizing our library, sensor readings can be as long as 2 seconds old.
 
 ![dht](https://user-images.githubusercontent.com/38745074/112116743-d40e2d00-8b77-11eb-88c1-bf1d0e0dc38b.jpg)
 
-6. _**Arduino IDE:**_
+4. _**Arduino IDE:**_
 
 The Arduino Software (IDE) allows you to write programs and upload them to your board. In the Arduino Software page you will find two options:
 If you have a reliable Internet connection, you should use the online IDE (Arduino Web Editor). It will allow you to save your sketches in the cloud, having them available from any device and backed up. You will always have the most up-to-date version of the IDE without the need to install updates or community generated libraries.If you would rather work offline, you should use the latest version of the desktop IDE.
 
 ![IDE](https://user-images.githubusercontent.com/38745074/112118077-403d6080-8b79-11eb-9c93-36d72b87f804.png)
+
+5. _**Node MCU:**_
+
+Arduino and Raspberry Pi do not have built-in support for wireless networks. Developers will have to add a wifi or cellular module to the board and write code to access the wireless module. So we can consider Node MCU in place of raspberry pi or arduino.The NodeMCU (Node MicroController Unit) is an open source software and hardware development environment that is built around a very inexpensive System-on-a-Chip (SoC) called the ESP8266. The ESP8266, designed and manufactured by Espressif Systems, contains all crucial elements of the modern computer: CPU, RAM, networking (wifi), and even a modern operating system and SDK. When purchased at bulk, the ESP8266 chip costs only $2 USD a piece. That makes it an excellent choice for IoT projects of all kinds. However, as a chip, the ESP8266 is also hard to access and use. You have to solder wires, with the appropriate analog voltage, to its PINs for the simplest tasks such as powering it on or sending a keystroke to the “computer” on the chip. And, you have to program it in low-level machine instructions that can be interpreted by the chip hardware. While this level of integration is not a problem when the ESP8266 is used as an embedded controller chip in mass-produced electronics, it is a huge burden for hobbyists, hackers, or students who want to experiment with it in their own IoT projects.
+    
