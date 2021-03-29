@@ -1,4 +1,4 @@
-Our Application is successfully working! and it is demoed here - (YOUTUBE LINK)
+Our Application is successfully working! and it is demoed here - https://youtu.be/Kmt-dXSA644
 
 Working Screenshot: 
 Data is successfully pushed from Arduino IDE to AWS
