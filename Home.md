@@ -7,4 +7,8 @@
 * https://github.com/arunampalli/IoT-on-AWS-Project-2/wiki/How-to-send-data-to-AWS-IoT%3F
 * https://github.com/arunampalli/IoT-on-AWS-Project-2/wiki/Project-Implementation
 
+Tutorial : http://csweb01.csueastbay.edu/~hm6898/
+
+Youtube Presentation : https://youtu.be/Kmt-dXSA644
+
 _**THANK YOU**_
