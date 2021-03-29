@@ -20,4 +20,4 @@ The Message Broker is a high throughput publish/subscribe (pub/sub) message brok
 
 2.1 _**AWS IoT Core in our Project:**_
 
-In our project we have pushed and stored our DHT sensor data on AWS cloud. It also sends an email if temperature is more than particular value.  
+In our project we have pushed and stored our DHT sensor data on AWS cloud.
