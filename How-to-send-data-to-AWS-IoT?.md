@@ -22,8 +22,4 @@
 <p>  Then we go back to the AWS Console, under Test we click on the MQTT test client and specify the topic that we have to subscribe to i.e, MQTT_TOPIC in arduino ide code. Then clicking on the subscribe to the topic will bring up the Temperature and humidity data here on AWS.</p>
 <img src="http://csweb01.csueastbay.edu/~zj2972/Pictures/sc16.png" width="1000" height="500">
 <img src="http://csweb01.csueastbay.edu/~zj2972/Pictures/sc17.png" width="1000" height="500">
-<p>
-      Next topic- <a href="http://csweb01.csueastbay.edu/~hm6898/Files/Project%20Implementation"> Project implementation</a>
-</p>
-</body>
-</html>
+
