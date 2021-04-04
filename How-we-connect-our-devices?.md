@@ -26,6 +26,3 @@
 <p>  <b> DHT dht(DHT_PIN, DHT_TYPE); </b> </p>
 <p>  Inside the void setup function, It is written to initialize the Serial Communication and the DHT Sensor. </p>
 <p>  A function named 'loop' to return humidity and temperature recursively. </p>
-<p>
-      <center> Next topic - <a href="http://csweb01.csueastbay.edu/~hm6898/Files/How%20to%20send%20data%20to%20AWS%20IoT"> How to send data to AWS IOT?</a> </center>
-</p>
