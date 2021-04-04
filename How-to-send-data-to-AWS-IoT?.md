@@ -1,10 +1,4 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>How to send data to AWS IoT?</title>
-</head>
-<body bgcolor="#E9967A">
-<center><h1>How to send data to AWS IoT?</h1>
+<h1>How to send data to AWS IoT?</h1>
 <p>  Firstly, we start off by logging into the AWS account with the appropriate credentials. Under services in the AWS console we have to click “IoT Core” service.</p>
 <p>  After which we click on Manage in the side navigation bar, under which we will find the Things option.</p>
 <img src="http://csweb01.csueastbay.edu/~zj2972/Pictures/sc2.png" width="1000" height="500">
@@ -32,6 +26,5 @@
 <p>
       Next topic- <a href="http://csweb01.csueastbay.edu/~hm6898/Files/Project%20Implementation"> Project implementation</a>
 </p>
-</center>
 </body>
 </html>
